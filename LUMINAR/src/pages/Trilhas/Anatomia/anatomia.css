@@ -1,0 +1,219 @@
+/* BASE */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f7fafc, #eef5ff);
+  color: #2c5030;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  padding: 40px 20px; /* aumentei bastante a altura */
+  text-align: center;
+
+  font-size: 32px; /* maior destaque */
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #ffffff;
+
+   background: #72aec6;
+
+  backdrop-filter: blur(10px);
+
+  border-bottom: none;
+
+}
+
+/* DESCRIÇÃO */
+.trilha-desc {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 30px;
+  color: #5f6f81;
+
+  position: relative;
+}
+
+/* GRID */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+/* CARD */
+.card {
+  background:#a3d9ef;
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 5px solid #72aec6;
+  position: relative;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(74, 144, 226, 0.15);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #4a90e2;
+}
+
+.card p {
+  font-size: 13px;
+  color: #6b7c93;
+}
+
+/* TAGS */
+.tags {
+  margin-top: 12px;
+}
+
+.tags span {
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 12px;
+  margin-right: 6px;
+  color: #2c3e50;
+}
+
+/* TAGS HARMÔNICAS */
+.tags span:nth-child(1) {
+  background: #d6eaff; /* azul claro */
+}
+
+.tags span:nth-child(2) {
+  background: #d4f5e9; /* verde suave */
+}
+
+.tags span:nth-child(3) {
+  background: #ede9ff; /* roxo leve */
+}
+
+.tags span:nth-child(4) {
+  background: #ffe9c7; /* amarelo suave */
+}
+
+.tags span:nth-child(5) {
+  background: #ffd6e7; /* rosa claro */
+}
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  padding: 25px;
+  text-align: center;
+  background: #4a90e2;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer-links {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.footer-links span {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links span:hover {
+  color: #4a90e2;
+}
+
+/* FUNDO */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+
+  background: rgba(44, 62, 80, 0.6);
+
+  display: flex;              /* ativa centralização */
+  justify-content: center;
+  align-items: center;        /* CENTRALIZA VERTICAL */
+
+  padding: 20px;
+  z-index: 1000;
+}
+
+/* CARD CENTRAL */
+.modal-content {
+  background: #ffffff;
+  border-radius: 15px;
+
+  width: 100%;
+  max-width: 600px;
+  height: 400px;              /* 🔥 TRAVA O TAMANHO */
+
+  padding: 20px;
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+
+  position: relative;
+
+  display: flex;              /* 🔥 permite controle interno */
+  flex-direction: column;
+}
+#modal-texto {
+  padding: 20px;
+  overflow-y: auto; 
+  flex: 1;
+  text-align: left;
+}
+
+/* BOTÃO FECHAR */
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 25px;
+  cursor: pointer;
+  color: #ff6b6b;
+  background: none;
+  border: none;
+}
+
+/* QR CODE */
+.qrcode {
+  width: 120px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+  background: #f7fafc;
+  padding: 10px;
+}

@@ -1,0 +1,209 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f7fafc, #eef5ff);
+  color: #2c3e50;
+}
+
+/* TÍTULOS */
+.trilha-titulo {
+  text-align: center;
+  font-size: 34px;
+  margin-top: 50px;
+  color: #4a90e2;
+
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+
+  text-shadow: 0 2px 10px rgba(74, 144, 226, 0.2);
+}
+
+/* DESCRIÇÃO */
+.trilha-desc {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 30px;
+  color: #5f6f81;
+
+  position: relative;
+}
+
+.gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 280px;
+  height: 180px;
+  border-radius: 20px;
+  padding: 20px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centraliza vertical */
+  align-items: flex-start; /* alinha à esquerda */
+  text-align: left;
+}
+
+/* Cores por trilha */
+.citologia {
+  background: #9bcf9f;
+}
+
+.genetica {
+  background: #ffaf87;
+}
+
+.anatomia {
+  background: #72aec6;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+}
+
+.card h2 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 50px;
+  padding: 25px;
+  text-align: center;
+  background: #4a90e2;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer-links {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.footer-links span {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links span:hover {
+  color: #4a90e2;
+}
+/* HERO (topo estilo landing) */
+.hero {
+  background: linear-gradient(135deg, #4a90e2, #357ABD);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  background: white;
+  color: #4a90e2;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+}
+
+/* INTRO */
+.intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 40px auto;
+  font-size: 25px;
+  color: #5f6f81;
+}
+
+/* SEÇÃO EDUCACIONAL */
+.educacional {
+  margin-top: 60px;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.educacional h2 {
+  color: #4a90e2;
+  margin-bottom: 60px;
+  font-size: 34px;
+}
+
+/* GRID 3x3 */
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 por linha */
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* CARDS */
+.beneficios div {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+/* HOVER BONITO */
+.beneficios div:hover {
+  background: #eaf4ff; /* azul claro suave */
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(74, 144, 226, 0.2);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .beneficios {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .beneficios {
+    grid-template-columns: 1fr;
+  }
+}

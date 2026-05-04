@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Luminar - Educação imersiva</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <!-- LINK DO CSS -->
+  <link rel="stylesheet" href="../styles/style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <h1>Luminar</h1>
+    <p>Educação imersiva que transforma o ensino em experiência</p>
+    <button onclick="document.querySelector('.gallery').scrollIntoView({behavior:'smooth'})">
+      Explorar Trilhas ↓
+    </button>
+  </header>
+
+  <section class="intro">
+    <h2>Aprenda de forma interativa</h2>
+    <p>
+      No Luminar, você não apenas estuda — você explora. Utilize modelos 3D,
+      interações e trilhas guiadas para entender conceitos de forma visual,
+      intuitiva e envolvente.
+    </p>
+  </section>
+
+  <h2 class="trilha-titulo">Trilhas educacionais</h2>
+
+  <section class="gallery">
+
+    <div class="card citologia" onclick="openTrilha('Trilhas/Citologia/citologia.html')">
+      <h2>Citologia</h2>
+      <p>Explore o universo celular e compreenda como a vida funciona em nível microscópico.</p>
+    </div>
+
+    <div class="card genetica" onclick="openTrilha('Trilhas/Genetica/genetica.html')">
+      <h2>Genética</h2>
+      <p>Descubra como os genes e o DNA moldam os seres vivos e suas características.</p>
+    </div>
+
+    <div class="card anatomia" onclick="openTrilha('Trilhas/Anatomia/anatomia.html')">
+      <h2>Anatomia</h2>
+      <p>Entenda o corpo humano através de estruturas, sistemas e visualizações 3D.</p>
+    </div>
+
+  </section>
+
+  <section class="educacional">
+    <h2>Por que usar o Luminar?</h2>
+
+    <div class="beneficios">
+      <div>
+        <h3>Aprendizado Visual</h3>
+        <p>Conteúdos em 3D que facilitam a compreensão de conceitos complexos.</p>
+      </div>
+
+      <div>
+        <h3>Interatividade</h3>
+        <p>Aprenda explorando, clicando e descobrindo cada detalhe.</p>
+      </div>
+
+      <div>
+        <h3>Engajamento</h3>
+        <p>Uma experiência moderna que prende a atenção e melhora o aprendizado.</p>
+      </div>
+
+      <div>
+        <h3>Aprendizado Ativo</h3>
+        <p>O estudante participa do processo, explorando conteúdos de forma prática e dinâmica.</p>
+      </div>
+
+      <div>
+        <h3>Clareza Conceitual</h3>
+        <p>Explicações visuais que tornam temas complexos mais simples e fáceis de entender.</p>
+      </div>
+
+      <div>
+        <h3>Acessibilidade</h3>
+        <p>Conteúdo intuitivo e adaptado para diferentes estilos de aprendizagem.</p>
+      </div>
+    </div>
+
+
+  </section>
+
+  <footer>
+    <p>© 2026 Luminar • Plataforma educacional interativa</p>
+    <div class="footer-links">
+      <span>📸 Instagram</span>
+      <span>✉️ Contato</span>
+      <span>🎓 Universidade</span>
+    </div>
+  </footer>
+
+  <script>
+    function openTrilha(pagina) {
+      window.location.href = pagina;
+    }
+  </script>
+
+</body>
+
+</html>
